@@ -4,9 +4,10 @@
 
 触れたことのある技術は以下の通り。
 
-- **Languages**: Python, JavaScript, TypeScript, C++
+- **Languages**: Python, JavaScript, TypeScript, C++, Swift
 - **Web**: Vanilla JS, React, HTML / CSS, Chrome Extension
 - **Hardware & IoT**: Sony SPRESENSE, M5Stack (AtomS3), Arduino
+- **Tools & Infra**: Git, GitHub
 - **AI & ML**: PyTorch, Gemini API
 
 ポートフォリオはこちら
