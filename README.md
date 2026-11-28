@@ -12,5 +12,3 @@
 
 ポートフォリオはこちら（React + Vite で制作）
 - [Portfolio ↗](https://ume-chika.github.io/Ume-Chika/)
-
-<!-- TODO: あとで消す テストメモ -->
