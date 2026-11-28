@@ -10,5 +10,5 @@
 - **Tools & Infra**: Git, GitHub
 - **AI & ML**: PyTorch, Gemini API
 
-ポートフォリオはこちら
+ポートフォリオはこちら（React + Vite で制作）
 - [Portfolio ↗](https://ume-chika.github.io/Ume-Chika/)
