@@ -7,8 +7,10 @@
 - **Languages**: Python, JavaScript, TypeScript, C++, Swift
 - **Web**: Vanilla JS, React, HTML / CSS, Chrome Extension
 - **Hardware & IoT**: Sony SPRESENSE, M5Stack (AtomS3), Arduino
-- **Tools & Infra**: Git, GitHub
+- **Tools & Infra**: Git, GitHub, Lniux CLI, SSH
 - **AI & ML**: PyTorch, Gemini API
 
-ポートフォリオはこちら
-- [Portfolio ↗](https://ume-chika.github.io/Ume-Chika/)
+ポートフォリオはこちら（React + Vite で制作）
+- [Portfolio ↗](https://ume-chika.github.io/Ume-Chik/)
+
+<!-- TODO: あとで消す テストメモ -->
