@@ -45,9 +45,8 @@ export function App() {
             <span className="site-subtitle">Ume-Chika</span>
           </h1>
           <p className="statement">
-            興味を持ったことから少しずつ勉強中。<br />
-            思いついたものを自分の手で実現できるエンジニアを目指しています。<br />
-            100歳まで挑戦を続けたいです。
+            ウェルビーイングを大事にしたい新米エンジニア。<br />
+            毎年何か新しいものを作りたい！届けたい！
           </p>
         </div>
       </header>
@@ -102,6 +101,15 @@ export function App() {
         )}
         <div className="footer-inner">
           <ul className="social-links">
+            <li>
+              <a
+                href="https://ume-chika.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Blog
+              </a>
+            </li>
             <li>
               <a
                 href="https://github.com/Ume-Chika"
