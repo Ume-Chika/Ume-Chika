@@ -1,4 +1,4 @@
-ウェルビーイングを大事にしたい新米エンジニア。
+ウェルビーイングを大事にしたい新米エンジニア。<br>
 毎年何か新しいものを作りたい！届けたい！
 
 触れたことのある技術は以下の通り。
@@ -9,6 +9,6 @@
 - **Tools & Infra**: Git, GitHub
 - **AI & ML**: PyTorch, Gemini API
 
-ポートフォリオはこちら（React + Vite で制作）
+ポートフォリオはこちら
 - [Portfolio ↗](https://ume-chika.github.io/Ume-Chika/)
 - [Blog ↗](https://ume-chika.com/)
